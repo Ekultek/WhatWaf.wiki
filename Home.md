@@ -12,4 +12,4 @@ Yes. Whatwaf does work. But keep in mind, just because something works for me do
  - [Screenshots](https://github.com/Ekultek/WhatWaf/wiki/Screenshots)
  - [Proof of concepts](https://github.com/Ekultek/WhatWaf/wiki/POC)
  - [Achievements](https://github.com/Ekultek/WhatWaf/wiki/Achievements)
- - [Get involved](https://github.com/Ekultek/WhatWaf/wiki/Get Involved)
+ - [Get involved](https://github.com/Ekultek/WhatWaf/wiki/Get-Involved)
