@@ -8,3 +8,6 @@
 
 `December 21st 2017`
   - Whatwaf starts trending on Github's Python list in 6th place
+
+`December 22nd 2017`
+  - Whatwaf has been on GitHub’s trending list for over 24 hours
