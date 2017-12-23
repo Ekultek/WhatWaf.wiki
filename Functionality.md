@@ -1,6 +1,8 @@
-# WhatWaf available arguments
+# WhatWaf available arguments and usage
 
 ```
+usage: ./whatwaf.py -[u|l] VALUE|PATH -[p|-pl] PAYLOADS --[args]
+
 optional arguments:
   -h, --help            show this help message and exit
 
@@ -36,9 +38,13 @@ misc arguments:
   --verbose             Run in verbose mode (more output)
   --hide                Hide the banner during the run
   --update              Update WhatWaf to the newest development version
-  --encode PAYLOAD TAMPER-SCRIPT-LOAD-PATH
+  -e PAYLOAD TAMPER-SCRIPT-LOAD-PATH, --encode PAYLOAD TAMPER-SCRIPT-LOAD-PATH
                         Encode a provided payload using a provided tamper
                         script
+  -el PATH TAMPER-SCRIPT-LOAD-PATH, --encode-list PATH TAMPER-SCRIPT-LOAD-PATH
+                        Encode a file containing payloads (one per line) by
+                        passing the path and load path
+  --save FILENAME       Save the encoded payloads into a file
 ```
 
 ---
@@ -90,5 +96,9 @@ misc arguments:
    - Hide the whatwaf banner during running. Will not change anything, just won't display the banner
  - `--update`
    - Update whatwaf to the newest development version. This flag allows a portable and easy way to keep the program updated without the need of re-cloning or re-downloading.
- - `--encode`
+ - `-e/--encode`
    - Provide a payload and a tamper script load path to encode the given payload with the tamper obfuscation. The load paths will be given after the successful tampering functions have been found, that way you can just copy and paste them.
+ - `-el/--encode-list`
+   - Provide a file path full of payloads to encode into a given tamper script. Must provide two arguments, a path and a tamper load path
+ - `--save`
+   - used in conjunction with the list encoding flag, specify a file to save the encoded payloads into
