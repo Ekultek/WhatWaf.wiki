@@ -12,5 +12,8 @@
 `December 22nd 2017`
   - Whatwaf has been on GitHub’s trending list for over 24 hours
 
+`December 27th 2017` 
+  - Whatwaf is featured on "The Hacker News" facebook page for the first time
+
 `December 28th 2017`
   - Whatwaf starts trending again, now in third spot`
