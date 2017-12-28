@@ -11,3 +11,6 @@
 
 `December 22nd 2017`
   - Whatwaf has been on GitHub’s trending list for over 24 hours
+
+`December 28th 2017`
+  - Whatwaf starts trending again, now in third spot`
