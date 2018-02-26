@@ -17,3 +17,6 @@
 
 `December 28th 2017`
   - Whatwaf starts trending again, now in third spot`
+
+`February 21st 2018`
+  - Whatwaf is ranked fifth on the top ten [opensource python projects](https://medium.mybridge.co/python-top-10-open-source-projects-v-feb-2018-7c3f163b2ad0)
