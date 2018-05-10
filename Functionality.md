@@ -10,7 +10,8 @@ mandatory arguments:
   arguments that have to be passed for the program to run
 
   -u URL, --url URL     Pass a single URL to detect the protection
-  -l PATH, --list PATH  Pass a file containing URL's (one per line) to detect
+  -l PATH, --list PATH, -f PATH, --file PATH
+                        Pass a file containing URL's (one per line) to detect
                         the protection
 
 request arguments:
@@ -32,19 +33,34 @@ request arguments:
   --force-ssl           Force the assignment of HTTPS instead of HTTP while
                         processing
 
-misc arguments:
-  arguments that don't fit in any other category
+encoding options:
+  arguments that control the encoding of payloads
 
-  --verbose             Run in verbose mode (more output)
-  --hide                Hide the banner during the run
-  --update              Update WhatWaf to the newest development version
   -e PAYLOAD TAMPER-SCRIPT-LOAD-PATH, --encode PAYLOAD TAMPER-SCRIPT-LOAD-PATH
                         Encode a provided payload using a provided tamper
                         script
   -el PATH TAMPER-SCRIPT-LOAD-PATH, --encode-list PATH TAMPER-SCRIPT-LOAD-PATH
                         Encode a file containing payloads (one per line) by
                         passing the path and load path
+
+output options:
+  arguments that control how WhatWaf handles output
+
+  -J, --json            Send the output to a JSON format
+  --tamper-int INT      Control the amount of tampers that are displayed
+                        (default is 5)
+
+misc arguments:
+  arguments that don't fit in any other category
+
+  --verbose             Run in verbose mode (more output)
+  --hide                Hide the banner during the run
+  --update              Update WhatWaf to the newest development version
   --save FILENAME       Save the encoded payloads into a file
+  --skip                Skip checking for bypasses and just identify the
+                        firewall
+  --verify-num INT      Change the default amount (5) to verify if there
+                        really is not a WAF present
 ```
 
 ---
@@ -60,10 +76,10 @@ misc arguments:
 #### Mandatory arguments
 ##### These arguments have to be passed in order for whatwaf to run
 
- - `-u/--url` 
-   - Pass a singular URL to run the identification and tampering tests on, the URL does not need to be passed with `http/https` if it is not present, `http` will be automatically assigned as the protocol
- - `-l/--list` 
-   - Pass a textual file containing URL's (one per line). Whatwaf will enumerate through the file and automatically assign a protocol to any URL observed to not have one.
+  - `-u URL, --url URL`     
+    - Pass a single URL to detect the protection
+  - `-l PATH, --list PATH, -f PATH, --file PATH`
+    - Pass a file containing URL's (one per line) to detect the protection
 
 #### Request arguments
 ##### These arguments control your HTTP requests, along with your headers
@@ -87,18 +103,34 @@ misc arguments:
  - `--force-ssl`
    - Passing this flag will force the URL to run behind HTTPS instead of HTTP.
 
+#### Encoding options:
+##### Arguments that control the encoding of payloads
+
+  - `-e PAYLOAD TAMPER-SCRIPT-LOAD-PATH, --encode PAYLOAD TAMPER-SCRIPT-LOAD-PATH`
+    - Encode a provided payload using a provided tamper script
+  - `-el PATH TAMPER-SCRIPT-LOAD-PATH, --encode-list PATH TAMPER-SCRIPT-LOAD-PATH`
+    - Encode a file containing payloads (one per line) by passing the path and load path
+
+#### Output options:
+##### Arguments that control how WhatWaf handles output
+
+  - `-J, --json`            
+    - Send the output to a JSON format
+   - `--tamper-int INT`      
+    - Control the amount of tampers that are displayed
+                        (default is 5)
+
 #### Misc arguments
 ##### Arguments that don't really fit into any other category
- 
- - `--verbose`
-   - Run the program with more output. This will display the status codes for each request, along with each payload produced from the tampering. It will also show each script loaded into the queues. It is advised to run with this flag if you are about to make an issue to further help the developers understand what's going on.
- - `--hide`
-   - Hide the whatwaf banner during running. Will not change anything, just won't display the banner
- - `--update`
-   - Update whatwaf to the newest development version. This flag allows a portable and easy way to keep the program updated without the need of re-cloning or re-downloading.
- - `-e/--encode`
-   - Provide a payload and a tamper script load path to encode the given payload with the tamper obfuscation. The load paths will be given after the successful tampering functions have been found, that way you can just copy and paste them.
- - `-el/--encode-list`
-   - Provide a file path full of payloads to encode into a given tamper script. Must provide two arguments, a path and a tamper load path
- - `--save`
-   - used in conjunction with the list encoding flag, specify a file to save the encoded payloads into
+  - `--verbose`             
+    - Run in verbose mode (more output)
+  - `--hide`                
+    - Hide the banner during the run
+  - `--update`              
+    - Update WhatWaf to the newest development version
+  - `--save FILENAME`       
+    - Save the encoded payloads into a file
+  - `--skip`                
+    - Skip checking for bypasses and just identify the firewall
+  - `--verify-num INT`      
+    - Change the default amount (5) to verify if there really is not a WAF present
