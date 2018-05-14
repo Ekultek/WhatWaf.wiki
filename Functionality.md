@@ -46,7 +46,10 @@ encoding options:
 output options:
   arguments that control how WhatWaf handles output
 
+  -F, --format          Format the output into a dict and display it
   -J, --json            Send the output to a JSON format
+  -Y, --yaml            Send the output to a YAML file
+  -C, --csv             Send the output to a CSV file
   --tamper-int INT      Control the amount of tampers that are displayed
                         (default is 5)
 
@@ -114,11 +117,14 @@ misc arguments:
 #### Output options:
 ##### Arguments that control how WhatWaf handles output
 
+  - `-F, --format`          
+    - Format the output into a dict and display it
   - `-J, --json`            
     - Send the output to a JSON format
-   - `--tamper-int INT`      
-    - Control the amount of tampers that are displayed
-                        (default is 5)
+  - `-Y, --yaml`            
+    - Send the output to a YAML file
+  - `-C, --csv`             
+    - Send the output to a CSV file
 
 #### Misc arguments
 ##### Arguments that don't really fit into any other category
