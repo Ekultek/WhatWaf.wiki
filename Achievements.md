@@ -20,3 +20,6 @@
 
 `February 21st 2018`
   - Whatwaf is ranked fifth on the top ten [opensource python projects](https://medium.mybridge.co/python-top-10-open-source-projects-v-feb-2018-7c3f163b2ad0)
+
+`March 19th, 2018`
+  - WhatWaf reaches 660 stars on Github
