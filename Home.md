@@ -6,6 +6,10 @@ Whatwaf is a tool that saves pentesters the headache of discovering bypasses for
 
 Yes. Whatwaf does work. But keep in mind, just because something works for me doesn't necessarily mean that it is going to work for you. I have a few [proof of concepts](https://github.com/Ekultek/WhatWaf/wiki/POC) that you can see by clicking on the provided link. However, if you find that whatwaf is not working as you expected, please create a report about the problem [here](https://github.com/Ekultek/WhatWaf/issues), and I will do my absolute best to help you.
 
+# Questions better discussed in private?
+
+If you have any questions or concerns that you would rather discuss in private, you may contact the whatwaf developers at staysalty@protonmail.com. Allow 48 hours for a reply to be given.
+
 # Useful links
 
  - [Functionality](https://github.com/Ekultek/WhatWaf/wiki/Functionality)
