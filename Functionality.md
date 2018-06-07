@@ -32,6 +32,16 @@ request arguments:
                         line
   --force-ssl           Force the assignment of HTTPS instead of HTTP while
                         processing
+  --check-tor           Check your Tor connection
+  -H HEADER=VALUE,HEADER=VALUE.., --headers HEADER=VALUE,HEADER=VALUE..
+                        Add your own custom headers to the request. To use
+                        multiple separate headers by comma. Your headers need
+                        to be exact(IE: Set-Cookie=a345ddsswe,X-Forwarded-
+                        For=127.0.0.1)
+  --throttle THROTTLE-TIME (seconds)
+                        Provide a sleep time per request (default is 0)
+  --timeout TIMEOUT     Control the timeout time of the requests (default is
+                        15)
 
 encoding options:
   arguments that control the encoding of payloads
@@ -50,8 +60,11 @@ output options:
   -J, --json            Send the output to a JSON file
   -Y, --yaml            Send the output to a YAML file
   -C, --csv             Send the output to a CSV file
+  --fingerprint         Save all fingerprints for further investigation
   --tamper-int INT      Control the amount of tampers that are displayed
                         (default is 5)
+  --traffic FILENAME    store all HTTP traffic headers into a file of your
+                        choice
 
 misc arguments:
   arguments that don't fit in any other category
