@@ -1,7 +1,7 @@
 # WhatWaf available arguments and usage
 
 ```
-usage: ./whatwaf.py -[u|l] VALUE|PATH -[p|-pl] PAYLOADS --[args]
+usage: ./whatwaf.py -[u|l|b] VALUE|PATH|PATH -[p|-pl] PAYLOADS --[args]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -13,6 +13,9 @@ mandatory arguments:
   -l PATH, --list PATH, -f PATH, --file PATH
                         Pass a file containing URL's (one per line) to detect
                         the protection
+  -b FILE-PATH, --burp FILE-PATH
+                        Pass a Burp Suite request file to perform WAF
+                        evaluation
 
 request arguments:
   arguments that will control your requests
@@ -42,6 +45,10 @@ request arguments:
                         Provide a sleep time per request (default is 0)
   --timeout TIMEOUT     Control the timeout time of the requests (default is
                         15)
+  -P, --post            Send a POST request, default request type is GET
+  -D POST-STRING, --data POST-STRING
+                        Send this data with the POST request (IE
+                        password=123&name=Josh)
 
 encoding options:
   arguments that control the encoding of payloads
@@ -96,6 +103,8 @@ misc arguments:
     - Pass a single URL to detect the protection
   - `-l PATH, --list PATH, -f PATH, --file PATH`
     - Pass a file containing URL's (one per line) to detect the protection
+  - `-b FILE-PATH, --burp FILE-PATH`
+    - Pass a Burp Suite request file to perform WAF evaluation
 
 #### Request arguments
 ##### These arguments control your HTTP requests, along with your headers
