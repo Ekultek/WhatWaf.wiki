@@ -23,3 +23,6 @@
 
 `March 19th, 2018`
   - WhatWaf reaches 660 stars on Github
+
+`July ?, 2018`
+ - WhatWaf makes [another](https://www.analyticsindiamag.com/top-open-source-python-projects-for-beginners/) top 10 list
