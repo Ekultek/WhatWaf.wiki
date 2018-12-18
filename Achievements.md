@@ -29,3 +29,6 @@
 
 `August 9th, 2018`
   - WhatWaf hits 726 starts on Github.
+
+`December 15th, 2018`
+  - Whatwaf turns a year old
