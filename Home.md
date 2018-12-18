@@ -8,7 +8,7 @@ Yes. Whatwaf does work. But keep in mind, just because something works for me do
 
 # Questions better discussed in private?
 
-If you have any questions or concerns that you would rather discuss in private, you may contact the whatwaf developers at staysalty@protonmail.com. Allow 48 hours for a reply to be given.
+If you have any questions or concerns that you would rather discuss in private, you may contact the whatwaf developers at staysaltyy@protonmail.com. Allow 48 hours for a reply to be given.
 
 # Useful links
 
