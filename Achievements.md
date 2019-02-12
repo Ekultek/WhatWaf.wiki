@@ -32,3 +32,6 @@
 
 `December 15th, 2018`
   - Whatwaf turns a year old
+
+`February 12, 2019`
+  - Whatwaf hits 1k stars!!
