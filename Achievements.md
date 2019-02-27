@@ -35,3 +35,4 @@
 
 `February 12, 2019`
   - Whatwaf hits 1k stars!!
+  - Whatwaf makes 16th place in the `34 amazing python libraries` [reference](https://medium.mybridge.co/34-amazing-python-open-source-libraries-for-the-past-year-v-2019-93d6ee11aceb)
