@@ -8,7 +8,7 @@ WAF identification is pretty standard when it comes to whatwaf, I passed the fol
 
 ### Finding bypasses for WAF's
 
-Finding bypasses is a little more complicated since there is no _exact_ way to determine a bypass without trying thousands of different methods over and over again in different ways. For the sake of simplicity and in the spirt of _KISS_ I decided to go with basic bypass tests. Of course the program allows you to encode any payloads into encodings of your choice and as many encodings as you want as you want. As an example for bypasses you can see [here](https://github.com/Ekultek/WhatWaf/blob/master/.github/README2.md#proof-of-concept). Once you have determined that a technique is working you can use the encoding arguments to create encoded payloads, view the cached payloads, and list tamper scripts:
+Finding bypasses is a little more complicated since there is no _exact_ way to determine a bypass without trying thousands of different methods over and over again in different ways. For the sake of simplicity and in the spirt of _KISS_ I decided to go with basic bypass tests. Of course the program allows you to encode any payloads into encodings of your choice and as many encodings as you want to use. As an example for bypasses you can see [here](https://github.com/Ekultek/WhatWaf/blob/master/.github/README2.md#proof-of-concept). Once you have determined that a technique is working you can use the encoding arguments to create encoded payloads, view the cached payloads, and list tamper scripts:
 
 Creating encoded payloads, for this payload I used `-e "SELECT * FROM information_schema.tables WHERE id LIKE '10'" content.tampers.space2plus content.tampers.randomtabify content.tampers.randomcase content.tampers.randomcomments`:
 
