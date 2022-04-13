@@ -1,6 +1,6 @@
 # WhatWaf XMR Mining
 
-Whatwaf is created by a small team of infsec enthusiasts and developers along with people from the OpenSource Community. Now whatwaf does not require very many funds for research and development due to most of the information being readily available online (WAF code, WAF names, etc).
+Whatwaf is created by a small team of infosec enthusiasts and developers along with people from the OpenSource Community. Now whatwaf does not require very many funds for research and development due to most of the information being readily available online (WAF code, WAF names, etc).
 
 However, some of the detection systems we come into contact with need to be purchased in order to be fully analyzed to the best of our abilities. This is where you come in, as of WhatWaf version 2.0 there is an optional XMR CPU mining tool built into it. It uses [xmrig](https://xmrig.com) and automatically installs it for you (Windows support is not functional yet and you will be told this upon attempting from a Windows system). Now CPU mining isn't very efficient, and is also not very fast, but xmrig also has support for GPU mining as well, so if you have a GPU it will use that as well. 
 
